@@ -18,10 +18,10 @@ The x86-64 kernel is usually around two to three times faster than the C kernel.
 I think it's cause the debug build doesn't optimize the C code cause it keeps loading the variables from memory.
 Assembly however does not need to fetch the values and instead just gets it from the register.
 
-## 3. Program Output with Correctness Check
+## 3. Program Output + Correctness Check
 
-The output photo can be found in the media folder
+![Program Output + Correction Check](media/lbyarch%20test%20result.png)
 
 ## 4. Video Demonstration
 
-The output video can be found in the media folder
+[Video Demonstration](media/presentation.mp4)
